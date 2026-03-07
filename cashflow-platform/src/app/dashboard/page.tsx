@@ -15,15 +15,14 @@ import { useRouter } from 'next/navigation';
 
 export default function DashboardPage() {
   const router = useRouter();
-  const { transactions, filteredTransactions } = useStore();
+  const { transactions, filteredTransactions, setTransactions } = useStore();
   const [showFilters, setShowFilters] = useState(false);
+  const [showTable, setShowTable] = useState(false);
   
-  // Generate mock data for demo if no transactions
-  useEffect(() => {
-    if (transactions.length === 0) {
-      // Demo mode - show message
-    }
-  }, [transactions]);
+  const handleLoadSampleData = () => {
+    const sampleData = generateSampleTransactions(500);
+    setTransactions(sampleData);
+  };
   
   const kpis = useMemo(() => {
     if (filteredTransactions.length === 0) {
