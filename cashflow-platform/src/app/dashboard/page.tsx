@@ -211,14 +211,23 @@ export default function DashboardPage() {
           initial={{ opacity: 0, y: -10 }}
           animate={{ opacity: 1, y: 0 }}
         >
-          <div className="flex items-center gap-4">
-            <TrendingUp className="text-copper-orange" size={32} />
-            <div>
-              <h3 className="text-lg font-bold text-light-surface mb-1">Demo Mode</h3>
-              <p className="text-light-surface/70">
-                You're viewing sample data. <button onClick={() => router.push('/import')} className="text-gold-accent hover:underline font-semibold">Import your Excel data</button> to see real insights.
-              </p>
+          <div className="flex items-center justify-between">
+            <div className="flex items-center gap-4">
+              <TrendingUp className="text-copper-orange" size={32} />
+              <div>
+                <h3 className="text-lg font-bold text-light-surface mb-1">Demo Mode</h3>
+                <p className="text-light-surface/70">
+                  You're viewing sample data. <button onClick={() => router.push('/import')} className="text-gold-accent hover:underline font-semibold">Import your Excel data</button> to see real insights.
+                </p>
+              </div>
             </div>
+            <button
+              onClick={handleLoadSampleData}
+              className="btn-primary flex items-center gap-2"
+            >
+              <Database size={20} />
+              Load Sample Data
+            </button>
           </div>
         </motion.div>
       )}
