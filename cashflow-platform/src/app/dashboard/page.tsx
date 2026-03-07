@@ -2,13 +2,15 @@
 
 import { useState, useMemo, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { Calendar, Filter, RefreshCw, TrendingUp, Download } from 'lucide-react';
+import { Calendar, Filter, RefreshCw, TrendingUp, Download, Database } from 'lucide-react';
 import DashboardLayout from '@/components/dashboard/DashboardLayout';
 import KPICard from '@/components/kpi/KPICard';
 import CashFlowChart from '@/components/charts/CashFlowChart';
 import DonutChart from '@/components/charts/DonutChart';
+import DataTable from '@/components/tables/DataTable';
 import { useStore } from '@/state/store';
 import { calculateKPIs, generateSparklineData, calculateTrend, generateMockPreviousPeriod } from '@/utils/calculations';
+import { generateSampleTransactions } from '@/utils/sampleData';
 import { useRouter } from 'next/navigation';
 
 export default function DashboardPage() {
