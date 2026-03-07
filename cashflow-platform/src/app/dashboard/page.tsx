@@ -350,6 +350,27 @@ export default function DashboardPage() {
           <div className="text-sm text-light-surface/60">Real-time sync active</div>
         </div>
       </motion.div>
+      
+      {/* Transaction Table */}
+      {transactions.length > 0 && (
+        <motion.div
+          className="mt-8"
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.9 }}
+        >
+          <div className="flex items-center justify-between mb-6">
+            <h2 className="text-2xl font-bold text-light-surface">Transaction Details</h2>
+            <button
+              onClick={() => setShowTable(!showTable)}
+              className="btn-secondary py-2 px-4 text-sm"
+            >
+              {showTable ? 'Hide Table' : 'Show Table'}
+            </button>
+          </div>
+          {showTable && <DataTable data={filteredTransactions} />}
+        </motion.div>
+      )}
     </DashboardLayout>
   );
 }
