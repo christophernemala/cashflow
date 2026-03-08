@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion';
 import { TrendingUp, TrendingDown } from 'lucide-react';
+import NumberTicker from '@/components/effects/NumberTicker';
 import { formatCurrency, formatNumber, formatPercentage } from '@/utils/formatters';
 
 interface KPICardProps {
