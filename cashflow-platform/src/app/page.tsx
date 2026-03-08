@@ -14,6 +14,7 @@ export default function Home() {
       <CinematicHero />
       <FeaturesSection />
       <KPIPreviewSection />
+      <GlobalTradeSection />
       <WorkflowSection />
       <DashboardPreviewSection />
       <Footer />
