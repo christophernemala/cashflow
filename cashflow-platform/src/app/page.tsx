@@ -1,6 +1,6 @@
 'use client';
 
-import HeroSection from '@/components/landing/HeroSection';
+import CinematicHero from '@/components/landing/CinematicHero';
 import FeaturesSection from '@/components/landing/FeaturesSection';
 import KPIPreviewSection from '@/components/landing/KPIPreviewSection';
 import WorkflowSection from '@/components/landing/WorkflowSection';
@@ -9,8 +9,8 @@ import Footer from '@/components/landing/Footer';
 
 export default function Home() {
   return (
-    <main className="min-h-screen">
-      <HeroSection />
+    <main className="min-h-screen bg-industrial-dark">
+      <CinematicHero />
       <FeaturesSection />
       <KPIPreviewSection />
       <WorkflowSection />
