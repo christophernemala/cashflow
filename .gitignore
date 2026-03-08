@@ -26,3 +26,7 @@ tsconfig.build.tsbuildinfo
 .tmp-*
 /e2e/**/test-results
 /e2e/**/.astro
+-e 
+# Environment files
+*.env
+*.env.*
