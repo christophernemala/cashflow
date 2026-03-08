@@ -63,7 +63,11 @@ export default function KPICard({
       </div>
       
       <div className="finance-number text-3xl text-light-surface mb-3 group-hover:text-gold-accent transition-colors">
-        {displayValue}
+        {typeof value === 'number' ? (
+          <NumberTicker value={value} format={format} duration={1.5} />
+        ) : (
+          displayValue
+        )}
       </div>
       
       <div className="flex items-center justify-between mb-3">
