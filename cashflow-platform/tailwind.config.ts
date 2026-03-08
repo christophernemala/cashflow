@@ -15,6 +15,12 @@ const config: Config = {
         'copper-orange': '#C97432',
         'gold-accent': '#D4AF37',
         'light-surface': '#F4F6F8',
+        // Core Metal Industrial Theme
+        'industrial-dark': '#0B1220',
+        'metal-gray': '#9CA3AF',
+        'metal-gold': '#D4AF37',
+        'cash-positive': '#22C55E',
+        'cash-negative': '#EF4444',
       },
       fontFamily: {
         sans: ['Inter', 'system-ui', 'sans-serif'],
